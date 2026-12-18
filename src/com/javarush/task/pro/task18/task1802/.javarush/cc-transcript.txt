@@ -1,0 +1,9 @@
+[15:46:19] (SessionStart) 🚪 Студент открыл сессию
+[15:46:19] (UserPromptSubmit) 🧑 Студент: В классе Solution есть статическое поле students , которое заполняется студентами (объектами типа Student) в main(). Student есть имя (поле ) и возраст (поле age ). Нужно методе У студента (класс name отсортировать в программе студентов по возрасту в убывающем порядке (от старшего к младшему). Для этого используется метод Collections.sort(ArrayList<Student> Comparator<Student>) в который передается список студентов students и компаратор сортировки по убыванию возраста. AgeComparator нужно Твоя задача — реализовать этот компаратор. Для этого в классе имплементировать интерфейс Comparator<Student> и реализовать метод int compare(Student student1, Student student2), который возвращает Числовое значение со следующими условиями
+[15:46:22] (PostToolUse) 🤖 Агент: LS
+[15:46:24] (PostToolUse) 🤖 Агент: Glob → **/*
+[15:46:29] (PostToolUse) 🤖 Агент: Read → AgeComparator.java
+[15:46:29] (PostToolUse) 🤖 Агент: Read → Student.java
+[15:46:29] (PostToolUse) 🤖 Агент: Read → Solution.java
+[15:46:35] (PostToolUse) 🤖 Агент: Edit → AgeComparator.java
+[15:46:42] (Stop) 💬 Ответ ИИ: [Агент Диего] ✅ Исправил `AgeComparator`: теперь он корректно реализует `Comparator<Student>` и срав…
